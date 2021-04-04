@@ -31,7 +31,7 @@
    Build,Execution,Deployment -> Compiler -> Annotation Processors
    ```
 
-   ![annotation-processor-setting](img/annotation-processor-setting.png)
+   ![annotation-processor-setting](https://raw.githubusercontent.com/wiki/vran-dev/prettyzoo/contributor-guid/img/annotation-processor-setting.png)
 
 4. Change build and run tool to gradle
 
