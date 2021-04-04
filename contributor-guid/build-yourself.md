@@ -23,7 +23,7 @@
    File -> New -> Project
    ```
 
-   ![project-import-setting](img/project-import-setting.png)
+   ![project-import-setting](https://raw.githubusercontent.com/wiki/vran-dev/prettyzoo/contributor-guid/img/project-import-setting.png)
 
 3. Enable annotation processor in Intellij IDEA settings
 
@@ -39,7 +39,7 @@
    Build,Execution,Deployment -> Build Tools -> Gradle
    ```
 
-   ![build-tool-setting](img/build-tool-setting.png)
+   ![build-tool-setting](https://raw.githubusercontent.com/wiki/vran-dev/prettyzoo/contributor-guid/img/build-tool-setting.png)
 
 
 
@@ -47,7 +47,7 @@
 
 Use Gradle task application/run to start PrettyZoo
 
-![img](img/running.png)
+![img](https://raw.githubusercontent.com/wiki/vran-dev/prettyzoo/contributor-guid/img/running.png)
 
 If you prefer command operation, you can use follow command to run
 
@@ -61,7 +61,7 @@ If you prefer command operation, you can use follow command to run
 
 You can build  executable software by gradle task
 
-![img/jpackage](img/jpackage.png)
+![img/jpackage](https://raw.githubusercontent.com/wiki/vran-dev/prettyzoo/contributor-guid/img/jpackage.png)
 
 or command
 

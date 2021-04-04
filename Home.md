@@ -8,6 +8,6 @@
 
 ## Contributor Guid
 
-- [build yourself](contributor-guid/build-yourself.md)
+- build yourself
 - project  module
 
