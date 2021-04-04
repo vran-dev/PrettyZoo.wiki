@@ -8,6 +8,6 @@
 
 ## Contributor Guid
 
-- build yourself
+- [build yourself](https://github.com/vran-dev/PrettyZoo/wiki/build-yourself)
 - project  module
 
